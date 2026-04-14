@@ -18,7 +18,7 @@ import java.net.http.HttpResponse;
 public class TranslatorResource {
 
 
-    private static final String GEMINI_API_KEY = "INPUT_YOUR_API_KEY";
+    private static final String GEMINI_API_KEY = "input_your_key_here";
     private static final String GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=" + GEMINI_API_KEY;
 
     @POST
